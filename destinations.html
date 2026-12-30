@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Destinations – WanderWorld</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-box" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16 8 14 14 8 16 10 10 16 8"></polygon>
+          </svg>
+        </span>
+        <div>
+          <span class="logo-name">Wander<span>World</span></span>
+          <small class="logo-sub">Explore Beyond Limits</small>
+        </div>
+      </a>
+
+      <input type="checkbox" id="menu-check" class="menu-check">
+      <label for="menu-check" class="menu-btn" aria-label="Toggle Menu">&#9776;</label>
+
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="destinations.html" class="active">Explore Destinations</a>
+        <a href="packages.html">Tour Packages</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-btn">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Explore Destinations</h1>
+        <p>Discover India's most popular beaches, hill stations, backwaters, royal forts, and mountain lakes.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> &nbsp;/&nbsp; Explore Destinations
+        </div>
+      </div>
+    </section>
+
+    <!-- All 6 Destinations with Exploration Details -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Popular Destinations</h2>
+          <p>Check the best season, ideal trip duration, and top attractions for each place.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Goa -->
+          <article id="goa" class="card">
+            <img src="goa.jpg" alt="Sunset waves on a sandy beach in Goa" class="card-img">
+            <div class="card-body">
+              <span class="badge">Coastal Escape</span>
+              <h3>Goa</h3>
+              <p>Enjoy calm beaches, golden sunsets, Portuguese streets, and relaxed seaside evenings.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> November – February</li>
+                <li><strong>Ideal Stay:</strong> 3 to 4 Days</li>
+                <li><strong>Highlights:</strong> Baga Beach, Fort Aguada, Old Goa</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;12,999</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Manali -->
+          <article id="manali" class="card">
+            <img src="manali.jpg" alt="Snow-capped mountains and green valley in Manali" class="card-img">
+            <div class="card-body">
+              <span class="badge">Hill Station</span>
+              <h3>Manali</h3>
+              <p>Fresh mountain air, snow-covered Himalayan peaks, pine forests, and scenic rivers.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> October – June</li>
+                <li><strong>Ideal Stay:</strong> 4 to 5 Days</li>
+                <li><strong>Highlights:</strong> Solang Valley, Rohtang Pass, Mall Road</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;14,500</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kashmir -->
+          <article id="kashmir" class="card">
+            <img src="kashmir.jpg" alt="Shikara boat on Dal Lake in Kashmir" class="card-img">
+            <div class="card-body">
+              <span class="badge">Valley Paradise</span>
+              <h3>Kashmir</h3>
+              <p>Peaceful Shikara rides on Dal Lake, lush gardens, and breathtaking valley views.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> March – October</li>
+                <li><strong>Ideal Stay:</strong> 5 to 6 Days</li>
+                <li><strong>Highlights:</strong> Dal Lake, Gulmarg, Pahalgam</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;22,999</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kerala -->
+          <article id="kerala" class="card">
+            <img src="kerala.jpg" alt="Traditional wooden houseboat in Kerala backwaters" class="card-img">
+            <div class="card-body">
+              <span class="badge">Nature Retreat</span>
+              <h3>Kerala</h3>
+              <p>Sail through quiet palm-lined backwaters on a houseboat surrounded by green nature.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> September – March</li>
+                <li><strong>Ideal Stay:</strong> 4 to 5 Days</li>
+                <li><strong>Highlights:</strong> Alleppey, Munnar, Kochi Fort</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;16,500</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Jaipur -->
+          <article id="jaipur" class="card">
+            <img src="jaipur.jpg" alt="Pink sandstone palace architecture in Jaipur" class="card-img">
+            <div class="card-body">
+              <span class="badge">Royal Heritage</span>
+              <h3>Jaipur</h3>
+              <p>Discover grand forts, pink sandstone palaces, colorful markets, and royal culture.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> October – March</li>
+                <li><strong>Ideal Stay:</strong> 3 Days</li>
+                <li><strong>Highlights:</strong> Hawa Mahal, Amber Fort, City Palace</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;10,999</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ladakh -->
+          <article id="ladakh" class="card">
+            <img src="ladakh.jpg" alt="Pangong Lake surrounded by mountains in Ladakh" class="card-img">
+            <div class="card-body">
+              <span class="badge">Adventure Icon</span>
+              <h3>Ladakh</h3>
+              <p>Blue high-altitude lakes, mountain passes, peaceful monasteries, and clear skies.</p>
+              <ul class="detail-list">
+                <li><strong>Best Time:</strong> May – September</li>
+                <li><strong>Ideal Stay:</strong> 6 to 7 Days</li>
+                <li><strong>Highlights:</strong> Pangong Lake, Nubra Valley, Leh</li>
+              </ul>
+              <div class="card-bottom">
+                <span class="price">From &#8377;26,999</span>
+                <a href="contact.html" class="btn btn-navy">Book Trip</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Travel Gallery -->
+    <section id="gallery" class="section bg-light">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Travel Gallery</h2>
+          <p>Explore mountains, beaches, forests, deserts, waterfalls, and famous tourist attractions.</p>
+        </div>
+
+        <div class="grid-3">
+          <figure class="gallery-card">
+            <img src="gallery-mountains.jpg" alt="Snow-capped mountains reflected in a lake">
+            <figcaption>Majestic Mountains</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="gallery-beach.jpg" alt="Aerial view of a tropical beach and blue ocean">
+            <figcaption>Tropical Beaches</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="gallery-forest.jpg" alt="Misty green pine forest with sunlight">
+            <figcaption>Misty Green Forests</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="gallery-taj.jpg" alt="Taj Mahal monument in Agra">
+            <figcaption>Taj Mahal, Agra</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="gallery-waterfall.jpg" alt="Waterfall surrounded by green cliffs">
+            <figcaption>Scenic Waterfalls</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="gallery-desert.jpg" alt="Golden sand dunes of the Thar Desert at sunset">
+            <figcaption>Thar Desert Dunes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Found a Place You Love?</h2>
+          <p>View our curated Tour Packages with day-by-day plans and pricing.</p>
+          <a href="packages.html" class="btn btn-sky">View Tour Packages</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            <span class="logo-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16 8 14 14 8 16 10 10 16 8"></polygon>
+              </svg>
+            </span>
+            <span class="logo-name">Wander<span>World</span></span>
+          </a>
+          <p class="footer-text">Explore Beyond Limits — simple, safe, and memorable travel experiences.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Explore Destinations</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-row">
+            <a href="contact.html" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="contact.html" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="contact.html" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.1 1.5A4.5 4.5 0 0 0 12 7.5v1A10.7 10.7 0 0 1 3 4s-4 9 5 13a11.6 11.6 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.1-.8A7.7 7.7 0 0 0 23 3z"></path>
+              </svg>
+            </a>
+            <a href="contact.html" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                <polygon points="10 9 15 12 10 15 10 9"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2026 WanderWorld – Explore Beyond Limits. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
